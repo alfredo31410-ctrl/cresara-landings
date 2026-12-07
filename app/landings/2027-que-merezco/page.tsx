@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import RegistrationForm from "./RegistrationForm";
+import RegistrationCta from "./RegistrationCta";
 import styles from "./landing.module.css";
 
 export const metadata: Metadata = {
@@ -66,9 +67,9 @@ export default function Manifestando2027Page() {
             </div>
           </dl>
 
-          <a className={styles.primaryCta} href="#registro">
+          <RegistrationCta className={styles.primaryCta}>
             REGISTRARME GRATIS <span aria-hidden="true">→</span>
-          </a>
+          </RegistrationCta>
           <p className={styles.ctaNote}>Acceso gratuito · Cupo limitado</p>
         </div>
       </section>
@@ -90,9 +91,9 @@ export default function Manifestando2027Page() {
             </article>
           ))}
         </div>
-        <a className={styles.secondaryCta} href="#registro">
+        <RegistrationCta className={styles.secondaryCta}>
           REGISTRARME GRATIS <span aria-hidden="true">→</span>
-        </a>
+        </RegistrationCta>
       </section>
 
       <section className={styles.journey} aria-labelledby="journey-title">
@@ -105,16 +106,16 @@ export default function Manifestando2027Page() {
           <li>Visualizar con claridad la vida que deseas cultivar.</li>
           <li>Convertir tus deseos en una intención posible para 2027.</li>
         </ol>
-        <a className={styles.lightCta} href="#registro">
+        <RegistrationCta className={styles.lightCta}>
           Quiero reservar mi lugar <span aria-hidden="true">→</span>
-        </a>
+        </RegistrationCta>
       </section>
 
-      <section className={styles.registration} id="registro" aria-labelledby="registration-title">
+      <section className={styles.registration} aria-labelledby="registration-title">
         <p className={styles.sectionLabel}>TU LUGAR TE ESTÁ ESPERANDO</p>
         <h2 id="registration-title">Manifestando el 2027 que merezco</h2>
         <p>Completa tus datos para recibir el acceso a la clase en vivo.</p>
-        <div className={styles.formContainer}>
+        <div className={styles.formContainer} id="formulario-registro">
           <RegistrationForm />
         </div>
       </section>
