@@ -7,6 +7,7 @@ import { campaignConfig as migajas } from "@/app/landings/ya-no-mas-migajas/camp
 import { campaignConfig as limites } from "@/app/landings/aprender-a-poner-limites/campaign.config";
 import { campaignConfig as acuerdosPareja } from "@/app/landings/acuerdos-y-limites-en-pareja/campaign.config";
 import { campaignConfig as superaTuEx } from "@/app/landings/supera-a-tu-ex/campaign.config";
+import { campaignConfig as queMerezco2027 } from "@/app/landings/2027-que-merezco/campaign.config";
 import type { CampaignConfig } from "./types";
 
 const campaigns: Record<string, CampaignConfig> = {
@@ -19,6 +20,7 @@ const campaigns: Record<string, CampaignConfig> = {
   [limites.slug]: limites,
   [acuerdosPareja.slug]: acuerdosPareja,
   [superaTuEx.slug]: superaTuEx,
+  [queMerezco2027.slug]: queMerezco2027,
 };
 export function getCampaignConfig(slug: string): CampaignConfig | null { return campaigns[slug] || null; }
 export function getWhatsAppGroupUrl(config: CampaignConfig) {
